@@ -13,15 +13,84 @@ const constitutionsData = {
         desc: "The longest written constitution of any sovereign country, embodying democracy, secularism, socialism, and republicanism with a federal structure.",
         pdf: "pdf/india.pdf",
         toc: [
+            { id: "ind-overview", title: "Overview" },
             { id: "ind-preamble", title: "Preamble" },
             { id: "ind-art1", title: "Article 1 (Union)" },
             { id: "ind-art14", title: "Article 14 (Equality)" },
             { id: "ind-art19", title: "Article 19 (Speech & Freedoms)" },
             { id: "ind-art21", title: "Article 21 (Life & Liberty)" },
             { id: "ind-art32", title: "Article 32 (Writs/Remedies)" },
-            { id: "ind-art51a", title: "Article 51A (Fundamental Duties)" }
+            { id: "ind-art51a", title: "Article 51A (Fundamental Duties)" },
+            { id: "ind-art74", title: "Article 74 (Cabinet & President)" },
+            { id: "ind-art110", title: "Article 110 (Money Bills)" },
+            { id: "ind-art124", title: "Article 124 (Supreme Court)" },
+            { id: "ind-art300a", title: "Article 300A (Right to Property)" },
+            { id: "ind-art324", title: "Article 324 (Election Commission)" },
+            { id: "ind-art352", title: "Article 352 (National Emergency)" },
+            { id: "ind-art356", title: "Article 356 (President's Rule)" },
+            { id: "ind-art368", title: "Article 368 (Power to Amend)" },
+            { id: "ind-art370", title: "Article 370 (Jammu & Kashmir)" },
+            { id: "ind-art395", title: "Article 395 (Repeals/End)" }
         ],
         content: {
+            "ind-overview": {
+                title: "Detailed Structural Directory of the Constitution of India",
+                num: "Overview",
+                text: `Originally containing 395 Articles divided into 22 Parts and 8 Schedules, the Indian Constitution is the longest written constitution in the world. As of 2024, it has evolved to approximately 448 Articles divided into 25 Parts and 12 Schedules, amended 106 times.
+
+### Part-by-Part Articles Breakdown
+- **Part I: The Union and its Territory** (Articles 1–4)
+- **Part II: Citizenship** (Articles 5–11)
+- **Part III: Fundamental Rights** (Articles 12–35)
+  - *Right to Equality* (Articles 14–18)
+  - *Right to Freedom* (Articles 19–22)
+  - *Right against Exploitation* (Articles 23–24)
+  - *Right to Freedom of Religion* (Articles 25–28)
+  - *Cultural and Educational Rights* (Articles 29–30)
+  - *Right to Constitutional Remedies* (Articles 32–35)
+- **Part IV: Directive Principles of State Policy** (Articles 36–51)
+- **Part IV-A: Fundamental Duties** (Article 51A)
+- **Part V: The Union** (Articles 52–151)
+  - *Executive (President, PM)* (Articles 52–78)
+  - *Parliament* (Articles 79–122)
+  - *Legislative Powers of President* (Article 123)
+  - *Union Judiciary (Supreme Court)* (Articles 124–147)
+  - *Comptroller & Auditor-General* (Articles 148–151)
+- **Part VI: The States** (Articles 152–237)
+- **Part VIII: The Union Territories** (Articles 239–242)
+- **Part IX, IX-A, IX-B: Local Governments** (Articles 243–243ZT)
+  - *Panchayats* (Articles 243–243O)
+  - *Municipalities* (Articles 243P–243ZG)
+  - *Cooperative Societies* (Articles 243ZH–243ZT)
+- **Part XI: Relations Between the Union and the States** (Articles 245–263)
+- **Part XII: Finance, Property, Contracts, and Suits** (Articles 264–300A)
+  - *Right to Property (Legal right)* (Article 300A)
+- **Part XIV & XIV-A: Public Services & Tribunals** (Articles 308–323B)
+- **Part XV: Elections** (Articles 324–329A)
+- **Part XVII: Official Language** (Articles 343–351)
+- **Part XVIII: Emergency Provisions** (Articles 352–360)
+  - *National Emergency* (Article 352)
+  - *President's Rule (State)* (Article 356)
+  - *Financial Emergency* (Article 360)
+- **Part XX: Amendment of the Constitution** (Article 368)
+
+### Major Constitutional Amendments List
+- **1st Amendment (1951)**: Created the Ninth Schedule to shield agrarian reform laws from judicial review; placed reasonable restrictions on freedom of speech.
+- **7th Amendment (1956)**: Restructured states on linguistic lines; abolished the old class divisions of states; established Union Territories.
+- **24th Amendment (1971)**: Clarified that Parliament has the supreme power to amend any part of the Constitution, including Part III (Fundamental Rights).
+- **42nd Amendment (1976)**: Known as the **'Mini-Constitution'**. Inserted the terms **'Socialist'**, **'Secular'**, and **'Integrity'** into the Preamble; added Part IV-A (Fundamental Duties); limited judicial review powers.
+- **44th Amendment (1978)**: Overturned the undemocratic clauses of the 42nd Amendment; restructured emergency declarations; deleted the Right to Property from the Fundamental Rights list (moved to Article 300A).
+- **52nd Amendment (1985)**: Introduced the Tenth Schedule, formalizing the Anti-Defection Law to prevent opportunistic party hopping.
+- **61st Amendment (1989)**: Lowered the voting age in national and state elections from 21 to 18 years.
+- **73rd & 74th Amendments (1992)**: Devolution of local self-government, giving constitutional status to Rural Panchayats and Urban Municipalities.
+- **86th Amendment (2002)**: Inserted Article 21A, establishing free and compulsory primary education for children aged 6 to 14 as a Fundamental Right.
+- **101st Amendment (2016)**: Introduced the national Goods and Services Tax (GST) framework.
+- **103rd Amendment (2019)**: Instituted a 10% reservation limit for Economically Weaker Sections (EWS) in education and jobs.
+- **104th Amendment (2020)**: Extended reservations for SCs/STs in legislative bodies; ended nominated seats for Anglo-Indians.
+- **105th Amendment (2021)**: Restored state governments' rights to recognize socially and educationally backward classes.
+- **106th Amendment (2023)**: Reserved one-third of all seats in the House of the People (Lok Sabha) and State Legislative Assemblies for women.`,
+                layman: "The Indian Constitution is the longest and most comprehensive codification of laws in the world. Over its history, it has been amended 106 times to address evolving socio-political needs. Major revisions like the 42nd Amendment (adding 'Secular' & 'Socialist' concepts) and the 86th Amendment (making primary education a mandatory human right) continue to define modern Indian democracy."
+            },
             "ind-preamble": {
                 title: "Preamble of the Constitution",
                 num: "Preamble",
@@ -63,6 +132,66 @@ const constitutionsData = {
                 num: "Article 51A",
                 text: "It shall be the duty of every citizen of India—\n(a) to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;\n(b) to cherish and follow the noble ideals which inspired our national struggle for freedom;\n(c) to uphold and protect the sovereignty, unity and integrity of India;\n(d) to defend the country and render national service when called upon to do so...\n(k) who is a parent or guardian to provide opportunities for education to his child...",
                 layman: "Added in 1976 (and expanded in 2002), Article 51A outlines **11 civic duties** for Indian citizens. Unlike Rights, these are not directly enforceable by courts, but serve as moral guides. They ask citizens to respect national symbols, protect the environment, safeguard public property, avoid violence, strive for excellence, and ensure children under 14 get schooling."
+            },
+            "ind-art74": {
+                title: "Article 74 - Council of Ministers to aid and advise President",
+                num: "Article 74",
+                text: "(1) There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President who shall, in the exercise of his functions, act in accordance with such advice:\n\nProvided that the President may require the Council of Ministers to reconsider such advice, either generally or otherwise, and the President shall act in accordance with the advice tendered after such reconsideration.",
+                layman: "Article 74 establishes the parliamentary system where the President (head of state) is bound to act on the advice of the Prime Minister and the Cabinet (real executive power). The President can send advice back once for reconsideration, but must follow it if the Cabinet returns it unchanged."
+            },
+            "ind-art110": {
+                title: "Article 110 - Definition of Money Bills",
+                num: "Article 110",
+                text: "(1) For the purposes of this Chapter, a Bill shall be deemed to be a Money Bill if it contains only provisions dealing with all or any of the following matters, namely:—\n(a) the imposition, abolition, remission, alteration or regulation of any tax;\n(b) the regulation of the borrowing of money or the giving of any guarantee by the Government of India...\n\n(3) If any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the House of the People thereon shall be final.",
+                layman: "Defines a Money Bill, which deals strictly with government taxes, spending, or borrowing. The Speaker of the Lok Sabha has the final authority to declare a bill as a Money Bill, which bypasses the voting power of the Rajya Sabha."
+            },
+            "ind-art124": {
+                title: "Article 124 - Establishment and constitution of Supreme Court",
+                num: "Article 124",
+                text: "(1) There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than seven other Judges.",
+                layman: "Establishes the Supreme Court of India as the apex court, outlining the appointment, qualifications, and removal process of Supreme Court judges."
+            },
+            "ind-art300a": {
+                title: "Article 300A - Persons not to be deprived of property save by authority of law",
+                num: "Article 300A",
+                text: "No person shall be deprived of his property save by authority of law.",
+                layman: "Originally, the Right to Property was a Fundamental Right (Article 19(1)(f)). The 44th Amendment in 1978 removed it and added Article 300A, making property ownership a constitutional/legal right instead. The state can still acquire private land for public projects, but only by passing a legal act and offering fair compensation."
+            },
+            "ind-art324": {
+                title: "Article 324 - Superintendence, direction and control of elections to be vested in an Election Commission",
+                num: "Article 324",
+                text: "(1) The superintendence, direction and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State and of elections to the offices of President and Vice-President held under this Constitution shall be vested in a Commission...",
+                layman: "Vests the power of conducting free and fair national and state elections in an independent body: the Election Commission of India, ensuring the election process is shielded from ruling government interference."
+            },
+            "ind-art352": {
+                title: "Article 352 - Proclamation of Emergency",
+                num: "Article 352",
+                text: "(1) If the President is satisfied that a grave emergency exists whereby the security of India or of any part of the territory thereof is threatened, whether by war or external aggression or armed rebellion, he may, by Proclamation, make a declaration to that effect...",
+                layman: "Allows the President to declare a National Emergency if the nation's security is threatened by war, external invasion, or 'armed rebellion' (changed from 'internal disturbance' by the 44th Amendment). During an emergency, the federal government gains sweeping powers over states and certain Fundamental Rights (except Articles 20 and 21) can be suspended."
+            },
+            "ind-art356": {
+                title: "Article 356 - Provisions in case of failure of constitutional machinery in States",
+                num: "Article 356",
+                text: "(1) If the President, on receipt of a report from the Governor of a State or otherwise, is satisfied that a situation has arisen in which the government of the State cannot be carried on in accordance with the provisions of this Constitution, the President may by Proclamation—\n(a) assume to himself all or any of the functions of the government of the State...",
+                layman: "Commonly known as President's Rule. If a state government collapses or fails to run according to the constitution, the federal government can dismiss the state legislature and assume direct rule over the state through the Governor."
+            },
+            "ind-art368": {
+                title: "Article 368 - Power of Parliament to amend the Constitution and procedure therefor",
+                num: "Article 368",
+                text: "(1) Notwithstanding anything in this Constitution, Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitution in accordance with the procedure laid down in this article...",
+                layman: "Outlines how the Constitution can be amended. It requires special majorities in Parliament and, for federal issues, ratification by half of the states. Note: The Supreme Court ruled in the Kesavananda Bharati case (1973) that Parliament cannot use Article 368 to destroy the 'Basic Structure' of the Constitution (such as democracy, secularism, or judicial independence)."
+            },
+            "ind-art370": {
+                title: "Article 370 - Temporary provisions with respect to the State of Jammu and Kashmir",
+                num: "Article 370",
+                text: "Notwithstanding anything in this Constitution,—\n(a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir;\n(b) the power of Parliament to make laws for the said State shall be limited to...",
+                layman: "Granted special autonomous status to Jammu and Kashmir, allowing it to have its own constitution, flag, and internal administrative authority. In August 2019, the President of India issued constitutional orders making all clauses of Article 370 inoperative, effectively integrating Jammu and Kashmir fully into the Indian Union."
+            },
+            "ind-art395": {
+                title: "Article 395 - Repeals",
+                num: "Article 395",
+                text: "The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act, but not including the Abolition of Privy Council Jurisdiction Act, 1949, are hereby repealed.",
+                layman: "The final article of the original Constitution. It officially repealed the colonial British rule acts (Indian Independence Act 1947 and Government of India Act 1935), declaring the Constitution of India as the sole supreme legal document governing the country."
             }
         }
     },
@@ -72,6 +201,7 @@ const constitutionsData = {
         desc: "The supreme law of the United States, famous for separation of powers (three branches of government) and checks and balances.",
         pdf: "pdf/usa.pdf",
         toc: [
+            { id: "usa-overview", title: "Overview" },
             { id: "usa-preamble", title: "Preamble" },
             { id: "usa-art1", title: "Article I (Congress)" },
             { id: "usa-art2", title: "Article II (President)" },
@@ -81,6 +211,64 @@ const constitutionsData = {
             { id: "usa-amend14", title: "Amendment XIV (Rights)" }
         ],
         content: {
+            "usa-overview": {
+                title: "Detailed Structural Directory of the US Constitution",
+                num: "Overview",
+                text: `Drafted in 1787 and ratified in 1788, the United States Constitution is the supreme law of the land and the shortest written constitution in active service. It contains 7 Articles followed by 27 subsequent Amendments.
+
+### The 7 Constitutional Articles Breakdown
+- **Article I: The Legislative Branch** (Sections 1–10)
+  - Vests lawmaking power in Congress (House of Representatives and Senate).
+  - Outlines fiscal powers (taxes, borrowing), trade regulation, and military declarations.
+- **Article II: The Executive Branch** (Sections 1–4)
+  - Vests power in the President and Vice President.
+  - Establishes Electoral College systems, presidential powers (Commander in Chief, Treaties, Appointments), and impeachment criteria.
+- **Article III: The Judicial Branch** (Sections 1–3)
+  - Vests federal judicial power in one Supreme Court and federal courts.
+  - Dictates lifetime tenure for judges and defines treason.
+- **Article IV: State Relations** (Sections 1–4)
+  - Requires states to extend 'Full Faith and Credit' to other states' public acts.
+  - Outlines citizen immunities, extraditions, and congressional admission of new states.
+- **Article V: The Amendment Process**
+  - Requires a two-thirds vote in both houses of Congress or constitutional convention to propose changes.
+  - Requires ratification by three-fourths of state legislatures or state conventions.
+- **Article VI: Federal Supremacy & Legal Oaths**
+  - Vests the Constitution, federal statutes, and treaties as the **Supreme Law of the Land**.
+  - Asserts federal assumption of pre-constitutional debts and bans religious tests for public office.
+- **Article VII: Ratification**
+  - Established that approval from 9 of the original 13 states was required to establish the Constitution.
+
+### All 27 US Amendments List
+- **Amendments 1–10: The Bill of Rights (1791)**:
+  - **1st**: Freedoms of speech, press, religion, assembly, and petition.
+  - **2nd**: Right to keep and bear arms.
+  - **3rd**: Restrictions on quartering soldiers.
+  - **4th**: Protection against unreasonable search and seizure.
+  - **5th**: Grand jury trials, double jeopardy, self-incrimination, and eminent domain.
+  - **6th**: Right to a speedy, public trial by jury in criminal cases.
+  - **7th**: Right to jury trial in civil cases.
+  - **8th**: Protection against excessive bail and cruel or unusual punishments.
+  - **9th**: Unenumerated rights belong to the people.
+  - **10th**: Reserved powers go to states or the people.
+- **11th Amendment (1795)**: State sovereign immunity from out-of-state lawsuits.
+- **12th Amendment (1804)**: Refined Electoral College rules for electing President/Vice President.
+- **13th Amendment (1865)**: Abolished slavery and involuntary servitude.
+- **14th Amendment (1868)**: Guaranteed equal protection under the law, due process for states, and citizenship rights.
+- **15th Amendment (1870)**: Prohibited denial of voting rights based on race or color.
+- **16th Amendment (1913)**: Allowed Congress to levy individual income taxes.
+- **17th Amendment (1913)**: Established direct election of US senators by popular vote.
+- **18th Amendment (1919)**: Instituted Prohibition (banned manufacture and sale of alcohol).
+- **19th Amendment (1920)**: Granted women the right to vote.
+- **20th Amendment (1933)**: Set term start dates for President (Jan 20) and Congress (Jan 3).
+- **21st Amendment (1933)**: Repealed the 18th Amendment (ended Prohibition).
+- **22nd Amendment (1951)**: Limited individual presidential terms to a maximum of two terms.
+- **23rd Amendment (1961)**: Allowed Washington D.C. to cast votes in the Electoral College.
+- **24th Amendment (1964)**: Outlawed poll taxes in federal elections.
+- **25th Amendment (1967)**: Codified rules for presidential succession, disability, and vacancies.
+- **26th Amendment (1971)**: Lowered the voting age to 18.
+- **27th Amendment (1992)**: Restricts congressional pay raises from taking effect until after an election.`,
+                layman: "The US Constitution provides the core architecture for American federalism. The first 10 amendments (Bill of Rights) secure personal freedoms, while historic updates like the Reconstruction Amendments (13th, 14th, 15th) and the 19th (women's suffrage) expanded equal rights to previously marginalized populations."
+            },
             "usa-preamble": {
                 title: "Preamble of the US Constitution",
                 num: "Preamble",
@@ -131,6 +319,7 @@ const constitutionsData = {
         desc: "Also known as the 'Post-war Constitution' or 'Pacifist Constitution', famous for Article 9 which renounces war.",
         pdf: "pdf/japan.pdf",
         toc: [
+            { id: "jap-overview", title: "Overview" },
             { id: "jap-preamble", title: "Preamble" },
             { id: "jap-art1", title: "Article 1 (The Emperor)" },
             { id: "jap-art9", title: "Article 9 (Renunciation of War)" },
@@ -139,6 +328,43 @@ const constitutionsData = {
             { id: "jap-art41", title: "Article 41 (Diet/Parliament)" }
         ],
         content: {
+            "jap-overview": {
+                title: "Detailed Structural Directory of the Japanese Constitution",
+                num: "Overview",
+                text: `Adopted in 1946 and effective in 1947, the Constitution of Japan serves as the supreme law of the nation, establishing a constitutional monarchy and a parliamentary cabinet system. Famous for its anti-war principles, it contains 11 Chapters and 103 Articles.
+
+### The 11 Chapters & 103 Articles Breakdown
+- **Chapter I: The Emperor** (Articles 1–8)
+  - Vests sovereignty in the people; defines the Emperor as a ceremonial symbol of state unity.
+  - Imperial properties belong to the state.
+- **Chapter II: Renunciation of War** (Article 9)
+  - Renounces war as a sovereign right of the nation and the threat or use of force to settle international disputes.
+  - Prohibits maintaining land, sea, and air forces or other war potential.
+- **Chapter III: Rights and Duties of the People** (Articles 10–40)
+  - Establishes equal rights under the law and bans nobility structures.
+  - Guarantees freedoms of assembly, association, speech, and academic pursuit.
+  - Assures judicial protections, right to work, and basic welfare rights.
+- **Chapter IV: The Diet** (Articles 41–64)
+  - Designates the Diet (consisting of the House of Representatives and the House of Councillors) as the highest organ of state power.
+- **Chapter V: The Cabinet** (Articles 65–75)
+  - Vests executive power in a Prime Minister and cabinet, answerable to the Diet.
+- **Chapter VI: Judiciary** (Articles 76–82)
+  - Guarantees judicial independence; establishes the Supreme Court as the final arbiter of constitutionality.
+- **Chapter VII: Finance** (Articles 83–91)
+  - Asserts that all public funds and expenditures must be approved by the Diet.
+- **Chapter VIII: Local Self-Government** (Articles 92–95)
+  - Formulates local self-rule and autonomous legislative powers for municipalities.
+- **Chapter IX: Amendments** (Article 96)
+  - Requires a two-thirds vote in both houses of the Diet followed by a majority vote in a public referendum to make changes.
+- **Chapter X: Supreme Law** (Articles 97–99)
+  - Vests the constitution as supreme over all laws, treaties, and public acts.
+- **Chapter XI: Supplementary Provisions** (Articles 100–103)
+  - Dictates details about transition, implementation, and original civil service oaths.
+
+### Amendments History
+- **Zero Amendments**: The Japanese Constitution has **never** been amended since it went into effect on May 3, 1947. The high threshold set by Article 96 and ongoing public debates regarding Article 9 have prevented any modifications.`,
+                layman: "The post-war Japanese Constitution is unique globally because it has never been modified. It remains exactly as written in 1946. Its core structures are a symbolic Emperor, a parliamentary cabinet, and Article 9 (renunciation of militarism), guaranteeing absolute popular sovereignty and peace."
+            },
             "jap-preamble": {
                 title: "Preamble of the Japanese Constitution",
                 num: "Preamble",
@@ -192,10 +418,27 @@ const constitutionsData = {
         ],
         content: {
             "eng-overview": {
-                title: "The Nature of the UK Constitution",
+                title: "Detailed Structural Directory of the UK (English) Constitution",
                 num: "Overview",
-                text: "The United Kingdom has an uncodified constitution. There is no single master document. Instead, it is found in Act of Parliament (Statute Law), Court Decisions (Common Law), Conventions (traditional unwritten rules), and academic treatises. \n\nIts key characteristics are flexibility (parliament can amend it via ordinary bills) and the twin pillars of Parliamentary Sovereignty and the Rule of Law.",
-                layman: "The UK is one of the very few countries without a written constitution book. It works on rules compiled over centuries: \n- **Statute Laws**: Laws written by Parliament (e.g. rights, devolution).\n- **Common Law**: Court judgments that set templates for the future.\n- **Conventions**: Unwritten traditions that everyone follows (like the Monarch always approving bills passed by Parliament).\n- It is highly flexible: Parliament can change constitutional rules easily by just passing a new law."
+                text: `Unlike most nations, the United Kingdom does not have a single codified constitution. Instead, its constitution is 'uncodified' and exists across multiple historic documents, acts of parliament (statutes), common law precedents, royal prerogatives, and unwritten conventions.
+
+### Twin Pillars of the UK Constitution
+1. **Parliamentary Sovereignty**: The Westminster Parliament is the supreme legal authority. It can make or unmake any law by simple majority. No court can strike down an Act of Parliament.
+2. **The Rule of Law**: The government and its agents must act within lawful authority, and everyone is equal before the law.
+
+### Key Historical Documents & Constitutional Statutes
+- **Magna Carta (1215)**: Established that the monarch is subject to the law; created early trials by peers and due process.
+- **Bill of Rights (1689)**: Finalized parliamentary supremacy over the Crown, banned suspension of laws by royal decree, protected parliamentary free speech, and outlawed excessive bail or cruel punishments.
+- **Act of Settlement (1701)**: Governed royal succession and protected the independence of judges from royal interference.
+- **Acts of Union (1707 & 1800)**: Formed the Kingdom of Great Britain (with Scotland) and the United Kingdom (with Ireland).
+- **Parliament Acts (1911 & 1949)**: Restricted the unelected House of Lords' powers, allowing the elected House of Commons to bypass their veto.
+- **European Communities Act (1972) / EU Withdrawal Act (2018)**: Governed the UK's participation in and eventual exit (Brexit) from European institutions.
+- **Human Rights Act (1998)**: Incorporated ECHR rights directly into UK law, allowing citizens to sue for rights violations in local courts.
+- **House of Lords Act (1999)**: Removed the majority of hereditary peers from the legislative chamber.
+- **Devolution Acts (1998)**: Established devolved parliaments and governments in Scotland, Wales, and Northern Ireland.
+- **Constitutional Reform Act (2005)**: Set up the independent UK Supreme Court, separating the judiciary from the House of Lords.
+- **Fixed-term Parliaments Act (2011) / Dissolution Act (2022)**: Set and subsequently restored prime ministerial discretion over election schedules.`,
+                layman: "The UK has an unwritten (uncodified) constitution built on century-old laws, court cases, and unwritten rules (conventions) like the monarch always rubber-stamping laws passed by parliament. This structure is highly flexible: Parliament can amend these constitutional rules by passing a regular law."
             },
             "eng-magna": {
                 title: "Magna Carta (1215) - The Great Charter",
