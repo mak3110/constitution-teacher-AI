@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitution Teacher - Global Laws Powered by AI</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Mermaid.js for Mindmap Rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>
+        mermaid.initialize({
+            startOnLoad: false,
+            theme: 'dark',
+            securityLevel: 'loose',
+            themeVariables: {
+                background: '#0f172a',
+                primaryColor: '#1e293b',
+                primaryTextColor: '#f8fafc',
+                lineColor: '#e2e8f0',
+                textColor: '#e2e8f0'
+            }
+        });
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="assets/logo.png" alt="Constitution Teacher Logo" class="logo-img" id="nav-logo">
+                <div class="logo-text">
+                    <span class="logo-title">CONSTITUTION TEACHER</span>
+                    <span class="logo-subtitle">GLOBAL LAWS POWERED BY AI</span>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#dashboard" class="nav-link active"><i class="fa-solid fa-compass"></i> Explore</a>
+                <a href="#ai-companion" class="nav-link"><i class="fa-solid fa-brain"></i> AI Companion</a>
+                <a href="#about" class="nav-link" id="btn-about"><i class="fa-solid fa-circle-info"></i> About</a>
+            </nav>
+            <div class="auth-area" id="auth-area">
+                <!-- Swapped dynamically via JS -->
+                <button class="btn btn-secondary" id="btn-login"><i class="fa-solid fa-right-to-bracket"></i> Log In</button>
+                <button class="btn btn-primary" id="btn-signup"><i class="fa-solid fa-user-plus"></i> Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-dashboard" id="dashboard">
+        <!-- Main Grid Layout -->
+        <div class="dashboard-grid">
+            
+            <!-- Left Pane: Constitution Viewer (60%) -->
+            <section class="viewer-section card">
+                <div class="viewer-header">
+                    <div class="selector-tabs">
+                        <button class="tab-btn active" data-country="india">
+                            <span class="flag">🇮🇳</span> India
+                        </button>
+                        <button class="tab-btn" data-country="usa">
+                            <span class="flag">🇺🇸</span> USA
+                        </button>
+                        <button class="tab-btn" data-country="japan">
+                            <span class="flag">🇯🇵</span> Japan
+                        </button>
+                        <button class="tab-btn" data-country="england">
+                            <span class="flag">🇬🇧</span> England
+                        </button>
+                    </div>
+                    <div class="action-buttons">
+                        <a href="#" id="btn-download-pdf" class="btn btn-sm btn-accent" download>
+                            <i class="fa-solid fa-file-pdf"></i> Download PDF
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Constitution Info Banner -->
+                <div class="info-banner" id="info-banner">
+                    <h2 class="country-title" id="country-title">Constitution of India</h2>
+                    <p class="country-meta" id="country-meta">Adopted: 26 Nov 1949 | Effective: 26 Jan 1950 | Length: 395 Articles</p>
+                    <p class="country-desc" id="country-desc">The longest written constitution of any sovereign country in the world, embodying principles of democracy, secularism, socialism, and republic.</p>
+                </div>
+
+                <!-- Constitution Text Browser Container -->
+                <div class="reader-container">
+                    <div class="reader-sidebar" id="reader-toc">
+                        <!-- Table of contents loaded dynamically -->
+                    </div>
+                    <div class="reader-content" id="reader-content">
+                        <!-- Loaded dynamically -->
+                        <div class="reader-placeholder">
+                            <i class="fa-solid fa-book-open fa-spin"></i>
+                            <p>Loading constitution text...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Pane: AI Companion (40%) -->
+            <section class="ai-section card" id="ai-companion">
+                <div class="ai-header">
+                    <div class="ai-title-group">
+                        <i class="fa-solid fa-robot pulse-icon"></i>
+                        <div>
+                            <h3>Legal AI Assistant</h3>
+                            <span class="ai-status">Local Engine Active</span>
+                        </div>
+                    </div>
+                    <!-- Assistant Tabs -->
+                    <div class="ai-tabs">
+                        <button class="ai-tab-btn active" data-tab="chat">
+                            <i class="fa-solid fa-comments"></i> Chat
+                        </button>
+                        <button class="ai-tab-btn" data-tab="mindmap">
+                            <i class="fa-solid fa-diagram-project"></i> Mindmap
+                        </button>
+                        <button class="ai-tab-btn" data-tab="explainer">
+                            <i class="fa-solid fa-bolt"></i> Explainer
+                        </button>
+                    </div>
+                </div>
+
+                <!-- AI Chat Panel -->
+                <div class="ai-panel active" id="panel-chat">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message ai-message">
+                            <div class="message-sender">
+                                <i class="fa-solid fa-robot"></i> Constitution AI
+                            </div>
+                            <div class="message-content">
+                                Hello! I am your AI Constitution Assistant. You can ask me any question about the constitutions of India, USA, Japan, or England. 
+                                <br><br>
+                                Try selecting any text in the reader to get a <strong>Layman explanation</strong>, or switch to the <strong>Mindmap</strong> tab to view visual structures!
+                            </div>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <div class="quick-prompts" id="quick-prompts">
+                            <!-- Populated based on current country -->
+                        </div>
+                        <form class="input-form" id="chat-form">
+                            <input type="text" id="chat-input" placeholder="Ask a question about the constitution..." required autocomplete="off">
+                            <button type="submit" class="btn btn-primary" id="btn-chat-send">
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- AI Mindmap Panel -->
+                <div class="ai-panel" id="panel-mindmap">
+                    <div class="mindmap-controls">
+                        <p>Generate a visual mindmap outlining various components of the active constitution:</p>
+                        <div class="mindmap-buttons">
+                            <button class="btn btn-sm btn-secondary mindmap-action" data-map="structure">
+                                <i class="fa-solid fa-sitemap"></i> Structure Map
+                            </button>
+                            <button class="btn btn-sm btn-secondary mindmap-action" data-map="rights">
+                                <i class="fa-solid fa-shield-halved"></i> Rights & Freedoms
+                            </button>
+                            <button class="btn btn-sm btn-secondary mindmap-action" data-map="powers">
+                                <i class="fa-solid fa-scale-balanced"></i> Separation of Powers
+                            </button>
+                        </div>
+                    </div>
+                    <div class="mindmap-canvas" id="mindmap-canvas">
+                        <div class="canvas-placeholder">
+                            <i class="fa-solid fa-diagram-project"></i>
+                            <p>Select a mindmap option above to generate a visual chart.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Explainer Panel -->
+                <div class="ai-panel" id="panel-explainer">
+                    <div class="explainer-container">
+                        <div class="explainer-info">
+                            <i class="fa-solid fa-circle-question"></i>
+                            <p>Highlight text in the reader to automatically explain legal terms and complex articles in simple, everyday language.</p>
+                        </div>
+                        <div id="explainer-active-card" class="explainer-card hidden">
+                            <div class="explainer-card-header">
+                                <span class="badge"><i class="fa-solid fa-quote-left"></i> Selected Article Text</span>
+                                <button class="btn-close" id="btn-clear-explainer"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+                            <div class="original-text" id="explainer-original"></div>
+                            <div class="explainer-card-body">
+                                <div class="badge badge-accent"><i class="fa-solid fa-lightbulb"></i> Layman Language Explanation</div>
+                                <div class="layman-text" id="explainer-layman"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Context Floating Explainer Button -->
+    <button id="floating-explain-btn" class="floating-btn hidden">
+        <i class="fa-solid fa-wand-magic-sparkles"></i> Explain in Layman terms
+    </button>
+
+    <!-- Sign Up Modal -->
+    <div class="modal-overlay" id="modal-signup">
+        <div class="modal-content card">
+            <div class="modal-header">
+                <h3>Create Account</h3>
+                <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="form-signup" class="modal-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="signup-name" placeholder="John Doe" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="signup-email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="signup-password" placeholder="••••••••" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                <p class="modal-footer-text">Already have an account? <a href="#" id="link-to-login">Log In</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Log In Modal -->
+    <div class="modal-overlay" id="modal-login">
+        <div class="modal-content card">
+            <div class="modal-header">
+                <h3>Welcome Back</h3>
+                <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="form-login" class="modal-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="login-email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="login-password" placeholder="••••••••" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Log In</button>
+                <p class="modal-footer-text">Don't have an account? <a href="#" id="link-to-signup">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div class="modal-overlay" id="modal-about">
+        <div class="modal-content card">
+            <div class="modal-header">
+                <h3>About Constitution Teacher</h3>
+                <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="about-body">
+                <div class="about-logo-container">
+                    <img src="assets/logo.png" alt="Logo" class="about-logo">
+                    <h4>Constitution Teacher</h4>
+                    <p>Version 1.0.0</p>
+                </div>
+                <hr>
+                <p><strong>Constitution Teacher</strong> is a premium, interactive educational portal designed to bring legal literacy to the world. Explore the foundational constitutional texts of major world powers: India, the United States, Japan, and the United Kingdom (England).</p>
+                <p>Equipped with a simulated context-aware Legal AI Assistant, you can instantly search key themes, view interactive structural mindmaps, and translate heavy legal vocabulary into layman terminology simply by selecting text in the document reader.</p>
+                <div class="features-list">
+                    <h5>Key Features:</h5>
+                    <ul>
+                        <li><i class="fa-solid fa-check text-success"></i> Premium, distraction-free reading mode</li>
+                        <li><i class="fa-solid fa-check text-success"></i> Clickable floating selection explainer (layman translation)</li>
+                        <li><i class="fa-solid fa-check text-success"></i> Mermaid.js-powered interactive mindmaps</li>
+                        <li><i class="fa-solid fa-check text-success"></i> PDF archives saved in main workspace</li>
+                        <li><i class="fa-solid fa-check text-success"></i> 100% Client-side privacy and offline performance</li>
+                    </ul>
+                </div>
+                <button class="btn btn-secondary btn-block modal-close-btn">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
